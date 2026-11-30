@@ -7,6 +7,8 @@ redirect_from:
   - /about.html
 ---
 
+{% include base_path %}
+
 ## Personal Details
 
 - **Name:** Junteng Liu
@@ -64,7 +66,7 @@ redirect_from:
 6. **Composing Parameter-Efficient Modules with Arithmetic Operations** (NeurIPS 2023)
    - Authors: Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He
 
-A complete publication list is also available on the [Publications page](/publications/), and my [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate) lists publications sorted by publication date.
+A complete publication list is also available on the [Publications page]({{ base_path }}/publications/), and my [Google Scholar profile](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate) lists publications sorted by publication date.
 
 ## Contact Information
 
